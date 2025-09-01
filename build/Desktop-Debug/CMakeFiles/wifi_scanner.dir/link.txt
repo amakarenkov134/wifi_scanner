@@ -1,0 +1,1 @@
+/usr/bin/clang++-18 -DQT_QML_DEBUG -g CMakeFiles/wifi_scanner.dir/wifi_scanner_autogen/mocs_compilation.cpp.o CMakeFiles/wifi_scanner.dir/main.cpp.o CMakeFiles/wifi_scanner.dir/mainwindow.cpp.o -o wifi_scanner  /usr/lib/x86_64-linux-gnu/libQt5Widgets.so.5.15.13 /usr/lib/x86_64-linux-gnu/libQt5Gui.so.5.15.13 /usr/lib/x86_64-linux-gnu/libQt5Core.so.5.15.13 
